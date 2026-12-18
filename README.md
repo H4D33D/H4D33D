@@ -13,6 +13,7 @@
 
 - 🛠️ I build tools that last: for niche needs, data preservation, and the things worth keeping
 - 🧬 CS is how I build. Anth is why I build.
+- 🎯 I never settle. I always find a way to make it better.
 - ⚫ Fan of circles, pills and perfectly rounded corners
 
 ---
@@ -31,6 +32,9 @@
 </p>
 
 <p align="center">
+  <a href="https://linkedin.com/in/your-profile">
+    <img src="https://img.shields.io/badge/LinkedIn-66023C?style=flat&logo=linkedin&logoColor=white">
+  </a>
   <a href="mailto:hadeed.fawad@icloud.com">
     <img src="https://img.shields.io/badge/Email-66023C?style=flat&logo=maildotru&logoColor=white">
   </a>
