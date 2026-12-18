@@ -32,9 +32,6 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/your-profile">
-    <img src="https://img.shields.io/badge/LinkedIn-66023C?style=flat&logo=linkedin&logoColor=white">
-  </a>
   <a href="mailto:hadeed.fawad@icloud.com">
     <img src="https://img.shields.io/badge/Email-66023C?style=flat&logo=maildotru&logoColor=white">
   </a>
